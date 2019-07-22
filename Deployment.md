@@ -4,7 +4,9 @@
 2. Get your vagrant box up: `vagrant up` 
 3. SSH into your machine to make the required configurations: `vagrant ssh`
 4. To ensure all changes have been applied: `vagrant reload`
-5. If done correctly, you'll be able to access NodeGoat at `10.19.17.12:4000`
+5. Start mongodb service: `sudo service mongod start`
+5. Start your site within your machine: `npm start` (remember to SSH in first!)
+5. If done correctly, you'll be able to access NodeGoat at `10.19.17.12:4000` on your local machine
 
 ***
 ## Deploying it elsewhere
