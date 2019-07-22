@@ -12,6 +12,7 @@ _E.g. if user is vagrant, then: `export PATH=/home/vagrant/NodeGoat/mongodb-src-
 
 ### Note
 * To check if mongodb is running normally, run: `cat /var/log/mongodb/mongod.log`
+
 Check for this line: `[initandlisten] waiting for connections on port 27017`
 
 * To reset db to default settings: `grunt db-reset:development`
