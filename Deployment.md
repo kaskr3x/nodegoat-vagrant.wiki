@@ -8,7 +8,9 @@
 
 ***
 ## Deploying it elsewhere
-### _Tested on GCP_
+
+_Tested on GCP_
+
 6. `nano config/env/all.js` and edit following parameters as such:
 *  port: process.env.PORT || 80
 *  hostName: x
